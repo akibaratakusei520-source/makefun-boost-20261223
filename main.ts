@@ -11,4 +11,4 @@ const targetDir = process.env.MAKEFUN_OUTPUT_DIR ?? join(root, "out");
 
 mkdirSync(targetDir, { recursive: true });
 copyFileSync(join(sourceDir, "POSTS.json"), join(targetDir, "POSTS.json"));
-console.log("boost posts list copied");
+console.log("boost posts list copied to output");
